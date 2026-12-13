@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- IDENTITAS WEBSITE -->
+<title>LINK SITUS TERBARU HARI INI GACOR | JALURDEWA138</title>
+
+<meta name="description" content="JALURDEWA138 - Halaman informasi akses situs, panduan pengunjung, informasi layanan dan tautan masuk serta pendaftaran.">
+<meta name="keywords" content="JALURDEWA138, situs terbaru, link situs hari ini, informasi situs, login, daftar">
+<meta name="author" content="JALURDEWA138">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow">
+
+<!-- GANTI DOMAIN INI DENGAN DOMAIN LANDING PAGE KAMU -->
+<link rel="canonical" href="https://DOMAIN-KAMU.com/">
+
+<!-- OPEN GRAPH -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="JALURDEWA138">
+<meta property="og:title" content="LINK SITUS TERBARU HARI INI GACOR">
+<meta property="og:description" content="JALURDEWA138 - Halaman informasi akses situs dan pendaftaran.">
+<meta property="og:url" content="https://jalurdewa138.biz.id/">
+<meta property="og:image" content="https://jalurdewa138.biz.id/assets/banner.jpg">
+<meta name="google-site-verification" content="FOtocSr6ViOyYHE9K8kgGpwXaiENILJ_mPWkVzaMlo4" />
+<!-- TWITTER -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JALURDEWA138 - Link Situs Hari Ini">
+<meta name="twitter:description" content="Informasi akses dan pendaftaran JALURDEWA138.">
+<meta name="twitter:image" content="https://jalurdewa138.biz.id/assets/banner.jpg">
+
+<meta name="theme-color" content="#000000">
+
+<!-- SCHEMA SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "JALURDEWA138",
+  "alternateName": "JALURDEWA138 - Link Situs Hari Ini",
+  "url": "https://jalurdewa138.biz.id/",
+  "description": "Halaman informasi JALURDEWA138.",
+  "inLanguage": "id-ID",
+  "image": "https://jalurdewa138.biz.id/assets/banner.jpg"
+}
+</script>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 35px 22px 25px;
+}
+
+/* LOGO */
+
+.logo-area {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.logo-area img {
+    width: 100%;
+    max-width: 470px;
+    height: 235px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
+    font-size: 65px;
+    font-weight: 1000;
+    font-style: italic;
+    letter-spacing: -4px;
+    background: linear-gradient(
+        120deg,
+        #fff,
+        #c9a47b,
+        #fff,
+        #078c7a
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* HEADLINE */
+
+.headline {
+    text-align: center;
+    font-family: monospace;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 10px 0 8px;
+    line-height: 1.5;
+}
+
+.sub-headline {
+    text-align: center;
+    font-size: 13px;
+    color: #bdbdbd;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* BANNER */
+
+.banner-area {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    background: #101010;
+    border: 1px solid rgba(255,255,255,.12);
+}
+
+.banner-area img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* BUTTON */
+
+.button-area {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.main-button {
+    width: 100%;
+    height: 73px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background: #699f8e;
+    color: #000;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    border: 2px solid rgba(255,255,255,.12);
+    transition: .25s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,.3);
+}
+
+.main-button:hover {
+    background: #82bba8;
+    transform: translateY(-2px);
+}
+
+.main-button:active {
+    transform: scale(.98);
+}
+
+/* TRUST */
+
+.trust-area {
+    width: 100%;
+    margin: 18px auto 0;
+    text-align: center;
+}
+
+.trust-area img {
+    width: 100%;
+    max-width: 510px;
+    height: auto;
+    object-fit: contain;
+}
+
+.trust-fallback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px 0;
+}
+
+.trust-item {
+    text-align: center;
+    color: #e5c65a;
+    font-size: 10px;
+    font-weight: bold;
+    min-width: 65px;
+}
+
+.trust-icon {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #d9b94b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 5px;
+    font-size: 17px;
+}
+
+/* SEO CONTENT */
+
+.info-section {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-card {
+    background: #0d0d0d;
+    border: 1px solid rgba(255,255,255,.10);
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.info-card h2 {
+    font-size: 15px;
+    color: #e5c65a;
+    margin-bottom: 6px;
+    letter-spacing: 0.4px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #cccccc;
+    line-height: 1.65;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 20px 0 15px;
+    font-family: monospace;
+    font-size: 19px;
+    letter-spacing: 2px;
+    line-height: 1.7;
+    color: #eee;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .main-container {
+        padding: 25px 15px 20px;
+    }
+
+    .logo-area img {
+        height: 190px;
+    }
+
+    .logo-text {
+        font-size: 48px;
+    }
+
+    .headline {
+        font-size: 16px;
+        letter-spacing: 1.5px;
+        margin: 8px 0 6px;
+    }
+
+    .sub-headline {
+        font-size: 12px;
+        margin-bottom: 14px;
+    }
+
+    .banner-area {
+        border-radius: 12px;
+    }
+
+    .button-area {
+        gap: 14px;
+    }
+
+    .main-button {
+        height: 67px;
+        font-size: 25px;
+        border-radius: 14px;
+    }
+
+    .info-card {
+        padding: 12px 14px;
+    }
+
+    .info-card h2 {
+        font-size: 14px;
+    }
+
+    .info-card p {
+        font-size: 12.5px;
+    }
+
+    .footer {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .main-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .headline {
+        font-size: 14px;
+    }
+
+    .main-button {
+        height: 58px;
+        font-size: 22px;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="main-container">
+
+    <!-- LOGO -->
+    <div class="logo-area">
+
+        <img
+            src="assets/logo.gif"
+            alt="JALURDEWA138 Logo"
+            onerror="this.outerHTML='<div class=&quot;logo-text&quot;>JALURDEWA138</div>'"
+        >
+
+    </div>
+
+    <!-- HEADLINE -->
+    <h1 class="headline">
+        SITUS SLOT TERPERCAYA HARI INI ! — JALURDEWA138
+    </h1>
+
+    <p class="sub-headline">
+        Situs Slot Terbaru dan terpercaya dan terupdate auto gacor maxwin
+    </p>
+
+    <!-- BANNER -->
+    <div class="banner-area">
+
+        <img
+            src="assets/banner.jpg"
+            alt="Banner JALURDEWA138"
+            onerror="this.parentElement.innerHTML='<div style=&quot;min-height:250px;display:flex;justify-content:center;align-items:center;color:#aaa;text-align:center;padding:25px;&quot;>Silakan pasang banner assets/banner.jpg</div>'"
+        >
+
+    </div>
+
+    <!-- LOGIN DAN DAFTAR -->
+    <nav class="button-area" aria-label="Akses Toko">
+
+        <a
+            href="https://jalurdewa138.biz.id/m/"
+            class="main-button"
+            rel="noopener noreferrer"
+        >
+            LOGIN TOKO
+        </a>
+
+        <a
+            href="https://jalurdewa138.biz.id/m/register"
+            class="main-button"
+            rel="noopener noreferrer"
+        >
+            DAFTAR TOKO
+        </a>
+
+    </nav>
+
+    <!-- TRUST BADGES -->
+    <section class="trust-area" aria-label="Informasi Layanan">
+
+        <img
+            src="assets/trust.png"
+            alt="Informasi layanan JALURDEWA138"
+            onerror="this.outerHTML='<div class=&quot;trust-fallback&quot;><div class=&quot;trust-item&quot;><div class=&quot;trust-icon&quot;>★</div>LAYANAN</div><div class=&quot;trust-item&quot;><div class=&quot;trust-icon&quot;>✓</div>INFORMASI</div><div class=&quot;trust-item&quot;><div class=&quot;trust-icon&quot;>◎</div>SUPPORT</div><div class=&quot;trust-item&quot;><div class=&quot;trust-icon&quot;>♛</div>BANTUAN</div></div>'"
+        >
+
+    </section>
+
+    <!-- SEO INFORMATION -->
+    <section class="info-section" aria-label="Detail Informasi">
+
+        <article class="info-card">
+
+            <h2>JalurDewa138 JALURDEWA138</h2>
+
+            <p>
+                JALURDEWA138 hadir sebagai halaman informasi utama
+                untuk memudahkan pengunjung mengakses layanan,
+                penawaran terbaru, serta jalur masuk dan pendaftaran
+                akun secara langsung.
+            </p>
+
+        </article>
+
+        <article class="info-card">
+
+            <h2>Situs Terbaru dan Informasi Layanan</h2>
+
+            <p>
+                Seluruh tautan utama disusun agar mudah dibuka
+                dari perangkat mobile maupun desktop dengan alur
+                yang ringkas, informasi yang jelas, serta dukungan
+                bantuan apabila dibutuhkan.
+            </p>
+
+        </article>
+
+        <article class="info-card">
+
+            <h2>Panduan Singkat Pengunjung</h2>
+
+            <p>
+                Gunakan tombol LOGIN TOKO untuk masuk ke akun
+                yang sudah terdaftar, atau pilih DAFTAR TOKO
+                untuk membuat akun baru pada halaman tujuan.
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        ALL RIGHTS RESERVED BY © SEO TOKO AYAM
+
+    </footer>
+
+</main>
+
+</body>
+</html>
